@@ -1,0 +1,79 @@
+WELCOME TO CUNPLUGGED!
+CUNPLUGGED is a music player intented to help you manage your music right here, right now on your very own terminal.
+
+CLARIFICATION:
+an album is just a collection of songs
+your lib is a library for you to store your songs both losely and inside albums (that are stored in the library)
+your q is a song queue where you can play your songs
+<song_name> -> name of the song
+<author_name> -> name of the author
+<song_path> -> any local path to the song file (mp3)
+
+here are the following commands with their functionality that you can use by entering the command name and giving the required inputs:
+
+IMPORTANT:
+note: each command is displayed in the format [COMMAND_NAME <input1> <input2> ... ] - functionality
+
+note: <song_name>, <author_name> CANNOT contain spaces and CANNOT exceed 99 characters each
+note: <song_path> CANNOT exceed 999 characters, cannot contain spaces and MUST be of mp3 format 
+note: <songinput_path> MUST be a path which CANNOT exceed 999 characters and CANNOT contain spaces to a txt file that MUST contains <song_name>, <author_name>, <song_path> in the FIRST LINE seperated by SPACES
+
+note: NO two albums can have SAME name
+note: <album_name> CANNOT exceed 99 characters and CANNOT contain spaces
+
+note: the q automatically loops back to the start when it ends
+
+note: when the current song is playing in q it will automatically keep looping until you go to the next song
+
+note: the PLAYRN commands are to make it easier to instantly play a song, think of it like if a song is playing in q and u just randomly want to play another song
+note: the PLAYRN commands will automatically add the songs being played to the q
+
+note: the index of a song in the q can be seen by using the command QVIEW
+note: the index of a song/album in the lib can be seen by using the command LVIEW
+note: the index of a song in an album can be seen by using the command AVIEW
+
+note: CUNPLUGGED will work as intended ONLY on linux
+
+COMMANDS:
+--SONG RELATED--
+[SPLAYRN <songinput_path>] - to play a song instantly irrespective of what is happening in the q
+[SLPLAYRN <index>] - to play a song from the lib of given index instantly irrespective of what is happening in the q 
+[SAPLAYRN <index_album> <index_song>] - to play a song of given index from album of given index instantly irrespective of what is happening in the q
+[SPAUSE] - to pause the current song being played in the q
+[SRESUME] - to resume the current song being played in the q
+[SRESTART] - to restart the current song being played in the q
+
+--Q RELATED--
+[QVIEW] - to view the q with indexes
+[QSTART] - to start playing music from the q
+[QSTARTFROM <index>] - to start playing music from the q starting from the given index
+[QSTOP] - to stop the q from playing music
+[QCURRENT] - to see the current song being played in the q
+[QNEXT] - to move to the next song in the q
+[QPREVIOUS] - to move to the previous song in the q
+[QADDS <songinput_path>]- to add a song to the q
+[QADDSL <index>] - to add a song from lib of given index to the q
+[QADDSA <index_album> <index_song>] - to add a song of given index from album of given index to the q
+[QADDA <index>] - to add the album of given index to the q
+[QREMOVES <index>] - to remove song of given index from the q
+[QCLEAR] - to clear the q
+
+--LIB RELATED--
+[LVIEW] - to view the lib
+[LVIEWS] - to view all the songs in the lib (including songs from albums)
+[LADDS <songinput_path>] - to add a song to the lib
+[LREMOVES <index>] - to remove song of given index from the lib 
+[LADDA <album_name>] - to create an album in the lib
+[LREMOVEA <index>] - to remove album of given index from the lib 
+
+--ALBUM RELATED--
+[AVIEW <index>] - to view the songs in the album of given index 
+[AADDS <songinput_path>] - to add a song to the album of given index 
+[AREMOVES <index_album> <index_song>] - to remove song of given index from album of given index 
+
+--OTHER--
+[HELP] - to view this information again
+[HISTORYC] - to view the command history of the current session
+[HISTORY] - to view the command history of the entire system until now
+[EXIT] - to exit CUNPLUGGED
+ 
